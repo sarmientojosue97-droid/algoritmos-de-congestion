@@ -35,9 +35,9 @@ button {
   to { opacity: 1; transform: translateY(0); }
 }
 
-.startup { background: #fffbea; }
-.drain { background: #fff4ec; }
-.probebw { background: #f0fdf4; }
-.probertt { background: #faf5ff; }
+.startup { background: #c2a836; }
+.drain { background: #c07c4c; }
+.probebw { background: #5bad74; }
+.probertt { background: #9374b4; }
 
 .nombre { font-weight: bold; margin-bottom: 4px; }

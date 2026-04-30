@@ -75,7 +75,7 @@ class modelo_bbr{
 
 
 
-// vista -----------------------------------------------------------
+// vista ---------------------------------------------------------
 class vista_bbr{
 
     constructor(){
@@ -103,11 +103,11 @@ class vista_bbr{
         const cuadro = document.createElement('div');
         cuadro.className = `cuadro ${cls}`;
         cuadro.innerHTML = `
-            <div class="nombre">${datos.fase} — Segundo ${datos.t}</div>
+            <div class="nombre">${datos.fase} ----------------------------------------------------------------- Segundo ${datos.t}</div>
             <div class="detalle">
                 ${datos.descripcion}<br>
-                Ventana (cwnd): <strong>${datos.ventana}</strong> &nbsp;|&nbsp;
-                Tasa de envío: <strong>${datos.tasa} Mbps</strong> &nbsp;|&nbsp;
+                Ventana (cwnd): <strong>${datos.ventana}</strong> &nbsp; ** &nbsp;
+                Tasa de envío: <strong>${datos.tasa} Mbps</strong> &nbsp; ** &nbsp;
                 BDP: <strong>${datos.bdp} Mb</strong>
             </div>`;
 
@@ -157,5 +157,5 @@ class controlador_bbr{
 
 }
 
-// controlador -----------------------------------------------
+// ------------------------------------------
 const app = new controlador_bbr();

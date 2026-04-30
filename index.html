@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>TCP BBR</title>
+        <link rel="stylesheet" href="estilos.css">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <h2>simulador TCP bbr</h2>
+
+        <div class="formulario">
+            <p>ancho de banda (Mbps)</p>
+            <input type="number" id="ancho" value="10">
+
+            <p>rtt minimo (ms)</p>
+            <input type="number" id="rtt" value="50">
+
+            <button onclick="app.iniciar()"> iniciar </button>
+            <button onclick="app.detener()"> detener </button>
+        </div>
+
+        <div id="salida"></div>
+
+    </body>
+
+</html>
